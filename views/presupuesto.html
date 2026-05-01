@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Allura&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Hogar Huellitas, Protectora de Animales</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logohuellitas1">
+                <img src="../assets/images/logohuellitas1.png" alt="huellitas" width="841" height="601">
+            </div>
+            <ul class="menu">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./contacto.html">Quiénes somos</a></li>
+                <li><a href="presupuesto.html" class="active">Adopta</a></li>
+                <li><a href="./portfolio.html">Conócelos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="formulario-adopcion">
+        <form action="#" method="post">
+            <h2>Formulario de adopción</h2>
+
+            <fieldset>
+                <legend>Datos personales</legend>
+
+                <!-- Para permitir escribir letras pero no números ni caractéres-->
+                <label for="nombre">Nombre completo</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Introduce tu nombre completo"
+                    pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+" title="Solo se permiten letras y espacios"
+                    oninput="this.value = this.value.replace(/[^A-Za-zÁÉÍÓÚáéíóúÑñ\s]/g, '')" required><br>
+                <span class="error">Este campo es obligatorio</span>
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="ejemplo@email.com"
+                    pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.(com|es|org)$"
+                    title="El email debe terminar en .com, .es o .org" required>
+                <span class="error">Este campo es obligatorio</span><br>
+
+                <!-- Para permitir escribir números pero no letras ni caractéres-->
+                <label for="telefono">Teléfono</label>
+                <input type="tel" name="telefono" id="telefono" placeholder="Introduce tu teléfono"
+                    pattern="[6789][0-9]{8}" title="Introduce un número de móvil válido (9 dígitos)"
+                    title="Introduce un número de móvil válido (9 dígitos)"
+                    oninput="this.value = this.value.replace(/[^0-9]/g, '')" required>
+                <span class="error">Este campo es obligatorio</span><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Tu hogar</legend>
+
+                <label for="vivienda">Tipo de vivienda</label>
+                <select name="vivienda" id="vivienda" required>
+                    <option value="">Selecciona</option>
+                    <option>Piso</option>
+                    <option>Casa sin jardín</option>
+                    <option>Casa con jardín</option>
+                </select><br>
+
+                <p>¿Vives de alquiler?</p>
+                <label for="alquiler-si">Sí</label>
+                <input type="radio" name="alquiler" id="alquiler-si" required>
+                <label for="alquiler-no">No</label>
+                <input type="radio" name="alquiler" id="alquiler-no"><br>
+
+                <label for="personas">¿Cuántas personas viven en casa?</label>
+                <input type="number" name="personas" id="personas" min="1" required><br>
+
+                <p>¿Hay niños?</p>
+                <label for="ninos-si">Sí</label>
+                <input type="radio" name="ninos" id="ninos-si" required>
+                <label for="ninos-no">No</label>
+                <input type="radio" name="ninos" id="ninos-no"><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Experiencia</legend>
+
+                <p>¿Has tenido mascotas antes?</p>
+                <label for="exp-si">Sí</label>
+                <input type="radio" name="experiencia" id="exp-si" required>
+                <label for="exp-no">No</label>
+                <input type="radio" name="experiencia" id="exp-no"><br>
+
+                <p>¿Tienes actualmente otras mascotas?</p>
+                <label for="otras-si">Sí</label>
+                <input type="radio" name="otras" id="otras-si" required>
+                <label for="otras-no">No</label>
+                <input type="radio" name="otras" id="otras-no"><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Sobre la adopción</legend>
+
+                <label for="animal">Animal que te interesa</label>
+                <select name="animal" id="animal" required>
+                    <option value="">Selecciona</option>
+                    <option>Perro</option>
+                    <option>Gato</option>
+                    <option>Hurón</option>
+                </select><br>
+
+                <label for="horas">¿Cuántas horas estaría solo al día?</label>
+                <input type="number" name="horas" id="horas" min="0" max="24" required><br>
+
+                <label for="motivo">¿Por qué quieres adoptar?</label>
+                <textarea name="motivo" id="motivo" rows="5" placeholder="Cuéntanos un poco más..."
+                    required></textarea><br>
+            </fieldset>
+
+            <label for="privacidad">
+                <input type="checkbox" id="privacidad" required>
+                Acepto la política de privacidad
+            </label><br>
+
+            <button type="submit" class="btn">Enviar solicitud</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <div class="contacto-container">
+            <div class="info-contacto">
+                <p><strong>Hogar Huellitas</strong></p>
+                <p>Calle Huellitas, 14, 28044, Fuenlabrada, Madrid</p>
+            </div>
+            <div class="redes">
+                <a href="https://www.instagram.com/lascronicasdebonnie?igsh=MWN5cHRtcmdrZjFiMQ==">
+                    <i class="fa-brands fa-instagram"></i>
+                    Hogar Huellitas
+                </a>
+                <a href="https://wa.me/34677302322" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    (+34)677302322
+                </a>
+                <a href="mailto:patriciaortizcobos@gmail.com">
+                    <i class="fa-regular fa-envelope"></i>
+                    Hogar Huellitas
+                </a>
+            </div>
+        </div>
+        <div class="footer-container">
+            <p>© 2026 Hogar Huellitas–Todos los derechos reservados.</p>
+            <p>Diseñada con ♡ por Patricia Ortiz</p>
+        </div>
+    </footer>
+</body>
+
+</html>

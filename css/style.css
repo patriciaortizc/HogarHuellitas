@@ -1,0 +1,937 @@
+*{
+    margin: 0;
+}
+
+
+body{
+    font-family: "Quicksand";
+    color: #3E2A1F;
+    background-image: url(./../assets/images/fondohuellitas.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.wrapper{
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.navbar{
+    background: linear-gradient(90deg, #f2e6dc, #c8d5b9);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.logohuellitas1{
+    display: flex;
+    justify-content: center;
+    padding: 5px 0;
+}
+.logohuellitas1 img{
+    height: 120px;
+    width: auto;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    list-style: none;
+    padding: 5px 0 10px 0;
+    margin: 0;
+    font-family: Poppins;
+}
+
+.menu li{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.menu a{
+    text-decoration: none;
+    color: inherit;
+}
+.menu ul a :active{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #8B5E3C;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.hero-text h1{
+    font-family: 'Pacifico', cursive;
+    font-size: 52px;
+    margin: 0;
+}
+
+.hero-text h2{
+    font-family: Poppins;
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.hero-text p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Botón de conocelos que redirige a página de galería */
+.btn{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #8B5E3C;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+}
+.btn:hover{
+    background:#6F472D;
+    color:white;
+}
+
+/* Imágenes del hero */
+.hero-img{
+    width: 50%;
+}
+
+.slider{
+    position: relative;
+    width: 100%;
+    height: 420px;
+}
+
+.slide{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    opacity: 0;
+    animation: fade 9s infinite;
+}
+
+.slide:nth-child(1){ 
+    animation-delay: 0s; 
+}
+.slide:nth-child(2){ 
+    animation-delay: 3s; 
+}
+.slide:nth-child(3){ 
+    animation-delay: 6s; 
+}
+
+@keyframes fade{
+    0%{opacity:0;}
+    8%{opacity:1;}
+    33%{opacity:1;}
+    41%{opacity:0;}
+    100%{opacity:0;}
+}
+
+.quepensar{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 0;
+}
+
+.quepensar-texto{
+    width: 50%;
+}
+
+.quepensar-texto h2{
+    font-family: Poppins;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.quepensar-texto p{
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+.quepensar-info{
+    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.card{
+    background: #f2e6dc;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.pros ul, .tucompromiso ul{
+    list-style: none;
+    padding: 0;
+}
+
+.pros li, .tucompromiso li{
+    margin-bottom: 8px;
+    margin-top: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+/* ICONOS */
+.pros li::before{
+    content: "❤";
+    position: absolute;
+    left: 0;
+    color: #a67c52;
+}
+
+.tucompromiso li::before{
+    content: "❤";
+    position: absolute;
+    left: 0;
+    color: #A3B18A;
+}
+
+/* ANIMALES */
+.animales{
+    padding: 30px 0 60px;
+    text-align: center;
+}
+.animales h2{
+    font-size: 24px; 
+    font-family: Poppins;
+    margin-bottom: 10px;
+}
+
+.animales p{
+    font-size: 18px; 
+    margin-bottom: 40px; 
+}
+
+.animalitos-container{
+    display: flex;
+    justify-content: center;
+    gap: 50px; 
+}
+
+.bichitos{
+    width: 260px;
+    background: #f2e6dc;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.bichitos:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.18);
+}
+
+.bichitos a{
+    text-decoration: none;
+    color:#3E2A1F;
+}
+
+.bichitos img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+
+.bichitos:hover img{
+    transform: scale(1.05);
+}
+
+footer{
+    margin-top: auto;
+    background: linear-gradient(180deg, #f2e6dc, #d8c3a5);
+    padding: 20px 0 20px;
+}
+
+.contacto-container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 90px;
+
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+}
+
+.info-contacto{
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.redes{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 16px;
+    align-items: flex-end;
+}
+
+.redes a{
+    text-decoration: none;
+    color: #3E2A1F;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.redes i{
+    font-size: 18px;
+}
+
+.footer-container{
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding: 15px 30px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    border-top: 1px solid rgba(62,42,31,0.2);
+}
+
+/* estilos de la página de contacto */
+.somos{
+    padding: 40px 20px;
+    text-align: justify;
+    justify-content: space-between;
+}
+.somos-text{
+    max-width: 800px;
+    margin: 0 auto;
+}
+.somos-text h2{
+    font-family: Poppins;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+.somos-text p{
+    font-size: 18px;
+    line-height: 1.8;
+}
+.primer-perrito{ 
+    margin-top: 30px;
+    text-align: center;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 25px;
+    background: #f2e6dc;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.primer-perrito img{
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin-top: 10px;
+}
+
+.primer-perrito p{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* seccion de contacto de la página quiénes somos*/
+
+.contacto-somos{
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contacto-somos h2{
+    font-family: Poppins;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contacto-somos p{
+    max-width: 700px;
+    margin: 0 auto 20px;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+
+}
+
+/*especificacion de contacto-somos para que no se modifique el contacto en el footer*/
+.contacto-somos .contacto-container{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: #f2e6dc;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.contacto-somos .info-contacto{
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.contacto-somos .redes{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+.contacto-somos .redes a{
+    text-decoration: none;
+    color: #3E2A1F;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+}
+
+.contacto-somos .redes a:hover{
+    color: #8B5E3C;
+    transform: translateX(5px);
+    transition: 0.2s;
+}
+
+
+.contacto-somos .mapa{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.contacto-somos .mapa img{
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/*estilos de la página del formulario de adopción, nombrada como presupuesto*/
+
+.formulario-adopcion{
+    padding: 40px 20px;
+}
+
+.formulario-adopcion form{
+    max-width: 800px;
+    margin: 0 auto 120px;
+    padding: 40px;
+    background: #f2e6dc;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    font-size: 18px;
+}
+
+.formulario-adopcion fieldset{
+    border: none;
+    margin-bottom: 35px;
+}
+
+.formulario-adopcion legend{
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-family: Poppins;
+}
+
+.formulario-adopcion label{
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+/* estilo de los inputs del formulario */
+.formulario-adopcion input,
+.formulario-adopcion select,
+.formulario-adopcion textarea{
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-family: Quicksand;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+
+
+.formulario-adopcion textarea{
+    resize: none;
+    min-height: 130px;
+}
+
+.formulario-adopcion p{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.formulario-adopcion p + label,
+.formulario-adopcion p + label + input,
+.formulario-adopcion p + label + input + label,
+.formulario-adopcion p + label + input + label + input{
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.formulario-adopcion input[type="radio"]{
+    width: auto;
+    margin: 0 5px;
+}
+
+.formulario-adopcion input[type="checkbox"]{
+    width: auto;
+}
+
+.formulario-adopcion label[for="privacidad"]{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.formulario-adopcion button{
+    width: 100%;
+    margin-top: 30px;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    background: #8B5E3C;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.formulario-adopcion button:hover{
+    background:#6F472D;
+}
+
+.formulario-adopcion input:focus,
+.formulario-adopcion textarea:focus,
+.formulario-adopcion select:focus{
+    outline: none;
+    border: 1px solid #8B5E3C;
+}
+
+/* Para validar los datos del formulario*/
+
+/* error cuando el usuario ha escrito algo que no puede ser válido. 
+invalid que detecta el error y placeholder-shown que hace que no salga el error antes de que el usuario escriba*/
+.formulario-adopcion input:not([type="number"]):invalid:not(:placeholder-shown),
+.formulario-adopcion textarea:invalid:not(:placeholder-shown){
+    border: 2px solid #d9534f;
+    background-color: #ffecec;
+}
+
+/* para que se ponga verde si lo que ha escrito sí es válido*/
+.formulario-adopcion input:not([type="number"]):valid:not(:placeholder-shown),
+.formulario-adopcion textarea:valid:not(:placeholder-shown){
+    border: 2px solid #5cb85c;
+    background-color: #f0fff4;
+}
+
+/* error en el número si el usuario lo pone mal  */
+.formulario-adopcion input[type="number"]:focus:invalid{
+    border: 2px solid #d9534f;
+    background-color: #ffecec;
+}
+
+/* Verde si el valor númerico que pone el usuario es válido */
+.formulario-adopcion input[type="number"]:valid{
+    border: 2px solid #5cb85c;
+    background-color: #f0fff4;
+}
+
+/* Rojo si el usuario interactúa pero no elige una opción */
+.formulario-adopcion select:focus:invalid{
+    border: 2px solid #d9534f;
+    background-color: #ffecec;
+}
+
+/* verde si el usuario elige opción */
+.formulario-adopcion select:valid{
+    border: 2px solid #5cb85c;
+    background-color: #f0fff4;
+}
+
+/* para los mensajes de error*/
+.formulario-adopcion .error{
+    display: none;
+    color: #d9534f;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* cuando el usuario escribe algo incorrecto */
+.formulario-adopcion input:not([type="number"]):invalid:not(:placeholder-shown) + .error,
+.formulario-adopcion textarea:invalid:not(:placeholder-shown) + .error{
+    display: block;
+}
+
+/* mensaje del número no válido */
+.formulario-adopcion input[type="number"]:focus:invalid + .error{
+    display: block;
+}
+
+/* mensaje del select no válido */
+.formulario-adopcion select:focus:invalid + .error{
+    display: block;
+}
+
+/* error de intentar enviar con huecos vacíos */
+.formulario-adopcion input:invalid:focus + .error,
+.formulario-adopcion textarea:invalid:focus + .error,
+.formulario-adopcion select:invalid:focus + .error{
+    display: block;
+}
+
+/* estilos de la página de animales en adopción (la de galería) */
+
+.amigosenadopcion{
+    padding: 30px 0 40px;
+    text-align: center;
+}
+.amigosenadopcion h2{
+    font-size: 24px; 
+    font-family: Poppins;
+    margin-bottom: 10px;
+}
+
+.amigosenadopcion p{
+    font-size: 18px; 
+    margin-bottom: 30px; 
+}
+
+.amigosenadopcion h3{
+    font-family: Poppins;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.amigos-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px; 
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.card-adopcion{
+    background: #f2e6dc;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card-adopcion img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 10px 0;
+    transition: transform 0.4s ease;
+}
+
+.card-adopcion p{
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.card-adopcion h4{
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+/*marca para saber en qué página estás en el nav*/
+.menu a.active::after{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: #8B5E3C;
+    margin-top: 5px;
+    border-radius: 2px;
+}
+
+/* RESPONSIVE PARA TABLET */
+@media (max-width: 900px) {
+
+    .wrapper{
+        padding: 0 24px;
+    }
+
+    /* NAV */
+    .menu{
+        gap: 32px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* HERO */
+    .hero{
+        flex-direction: column;
+        padding: 40px 0;
+        gap: 24px;
+    }
+    .hero-text,
+    .hero-img{
+        width: 100%;
+    }
+    .hero-text h1{
+        font-size: 40px;
+    }
+    .hero-text h2{
+        font-size: 20px;
+    }
+    .slider{
+        height: 320px;
+    }
+
+    /* QUEPENSAR */
+    .quepensar{
+        flex-direction: column;
+        padding: 40px 0;
+        gap: 24px;
+    }
+    .quepensar-texto,
+    .quepensar-info{
+        width: 100%;
+    }
+    .quepensar-texto p{
+        max-width: 100%;
+    }
+
+    /* ANIMALES */
+    .animalitos-container{
+        gap: 24px;
+    }
+    .bichitos{
+        width: 200px;
+    }
+
+    /* PORTFOLIO */
+    .amigos-container{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    /* FOOTER */
+    .contacto-container{
+        padding: 0 30px;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .redes{
+        align-items: flex-start;
+    }
+    .footer-container{
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        text-align: center;
+    }
+
+    /* CONTACTO SOMOS */
+    .contacto-somos .contacto-container{
+        padding: 24px;
+    }
+
+    /* FORMULARIO */
+    .formulario-adopcion form{
+        padding: 28px 20px;
+        margin-bottom: 60px;
+    }
+}
+
+/* RESPONSIVE PARA MOVIL */
+@media (max-width: 600px) {
+
+    .wrapper{
+        padding: 0 16px;
+    }
+
+    /* NAV */
+    .logohuellitas1 img{
+        height: 80px;
+    }
+    .menu{
+        gap: 16px;
+        font-size: 15px;
+        padding-bottom: 12px;
+    }
+    .menu li{
+        font-size: 15px;
+    }
+
+    /* HERO */
+    .hero{
+        padding: 28px 0;
+    }
+    .hero-text h1{
+        font-size: 32px;
+    }
+    .hero-text h2{
+        font-size: 17px;
+    }
+    .hero-text p{
+        font-size: 15px;
+    }
+    .slider{
+        height: 240px;
+    }
+
+    /* QUEPENSAR */
+    .quepensar{
+        padding: 28px 0;
+    }
+    .quepensar-info{
+        grid-template-columns: 1fr;
+    }
+    .quepensar-texto h2{
+        font-size: 22px;
+    }
+    .quepensar-texto p{
+        font-size: 15px;
+    }
+
+    /* ANIMALES */
+    .animales h2{
+        font-size: 20px;
+    }
+    .animales p{
+        font-size: 15px;
+    }
+    .animalitos-container{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .bichitos{
+        width: 100%;
+        max-width: 320px;
+    }
+    .bichitos img{
+        height: auto;
+        max-height: none;
+    }
+
+    /* PORTFOLIO */
+    .amigos-container{
+        grid-template-columns: 1fr;
+        gap: 20px;
+        margin: 20px auto;
+    }
+    .card-adopcion img{
+        height: auto;
+        max-height: none;
+    }
+    .amigosenadopcion h2{
+        font-size: 20px;
+    }
+    .amigosenadopcion p{
+        font-size: 15px;
+        padding: 0 8px;
+    }
+    .amigosenadopcion h3{
+        font-size: 19px;
+    }
+
+    /* FOOTER */
+    .contacto-container{
+        padding: 0 16px;
+    }
+    .footer-container{
+        padding: 12px 16px 0;
+        font-size: 12px;
+    }
+
+    /* QUIÉNES SOMOS */
+    .somos-text h2{
+        font-size: 20px;
+    }
+    .somos-text p{
+        font-size: 15px;
+    }
+    .primer-perrito p{
+        font-size: 15px;
+    }
+    .contacto-somos h2{
+        font-size: 24px;
+    }
+    .contacto-somos p{
+        font-size: 15px;
+    }
+    .contacto-somos .contacto-container{
+        padding: 20px 16px;
+        gap: 20px;
+    }
+
+    /* FORMULARIO */
+    .formulario-adopcion{
+        padding: 24px 8px;
+    }
+    .formulario-adopcion form{
+        padding: 20px 14px;
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+    .formulario-adopcion input,
+    .formulario-adopcion select,
+    .formulario-adopcion textarea{
+        font-size: 16px;
+        padding: 12px;
+    }
+    .formulario-adopcion button{
+        font-size: 16px;
+        padding: 14px;
+    }
+    .formulario-adopcion legend{
+        font-size: 17px;
+    }
+}
